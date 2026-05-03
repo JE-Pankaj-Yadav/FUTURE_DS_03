@@ -94,6 +94,13 @@ Steps performed:
 
 ---
 
+## Dataset
+The dataset is too large to upload on GitHub.
+You can download it from:
+https://www.kaggle.com/datasets/mkechinov/ecommerce-behavior-data-from-multi-category-store
+
+---
+
 ## 💡 Business Recommendations
 
 * Improve product pages (images, descriptions, UI/UX)
